@@ -39,3 +39,6 @@ Prioritize past responders, students, retirees and seniors, and don't assume bus
 - One bank and one campaign, so results may not generalize.
 - Signup rates for small groups (unknown job, low-volume months) can swing a lot.
 
+## Files
+- `bank data.xlsx`: Raw data, Clean data, and pivot tables
+
